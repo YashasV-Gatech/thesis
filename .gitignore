@@ -1,0 +1,4 @@
+analyze_repo/
+venv-thesis/
+__pycache__/
+logs/
