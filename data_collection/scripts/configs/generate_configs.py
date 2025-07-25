@@ -91,7 +91,7 @@ def generate_humanoid_param_config(output_path: Path):
     task_data = {'task_id': range(50)}
     param_names = ['mass', 'damping', 'friction']
     for param_name in param_names:
-        exponents = np.random.uniform(-3.0, 3.0, size=50)
+        exponents = np.random.uniform(-2.0, 2.0, size=50)
         task_data[f"{param_name}"] = 1.5**exponents
         
     tasks_df = pd.DataFrame(task_data)
@@ -115,7 +115,7 @@ def generate_walker_param_config(output_path: Path):
     task_data = {'task_id': range(50)}
     param_names = ['mass', 'damping', 'friction']
     for param_name in param_names:
-        exponents = np.random.uniform(-3.0, 3.0, size=50)
+        exponents = np.random.uniform(-2.0, 2.0, size=50)
         task_data[f"{param_name}"] = 1.5**exponents
         
     tasks_df = pd.DataFrame(task_data)
