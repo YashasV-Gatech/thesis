@@ -82,16 +82,13 @@ def main():
     all_data = []
 
     # --- Define common sampling/range strings for clarity ---
-    vel_sampling_str = "Uniform(1.0, 3.0)"
-    vel_range_str = "[1.0, 3.0]"
+    vel_sampling_str = "Log-Uniform(2.00^x, x ~ U[-1.0, 1.0])"
+    vel_range_str = f"[{2.0**-1.0:.3f}, {2.0**1.0:.3f}]"
     dir_sampling_str = "Uniform(0, 2π)"
     dir_range_str = f"[{0}, {2 * np.pi:.3f})"
 
-    param_sampling_str = "Log-Uniform(1.5^x, x ~ U[-3, 3])"
-    param_range_str = f"[{1.5**-3:.3f}, {1.5**3:.3f}]"
-
-    param_2_sampling_str = "Log-Uniform(1.5^x, x ~ U[-2, 2])"
-    param_2_range_str = f"[{1.5**-2:.3f}, {1.5**2:.3f}]"
+    param_sampling_str = "Log-Uniform(1.25^x, x ~ U[-2.5, 2.5])"
+    param_range_str = f"[{1.25**-2.5:.3f}, {1.25**2.5:.3f}]"
 
     # --- 1. Ant ---
     all_data.extend(get_summary_data(configs_dir / "ant_dir.csv", "Ant-Dir", dir_sampling_str, dir_range_str, ['direction']))
@@ -107,11 +104,11 @@ def main():
 
     # --- 4. Humanoid ---
     all_data.extend(get_summary_data(configs_dir / "humanoid_dir.csv", "Humanoid-Dir", dir_sampling_str, dir_range_str, ['direction']))
-    all_data.extend(get_summary_data(configs_dir / "humanoid_param.csv", "Humanoid-Param", param_2_sampling_str, param_2_range_str, ['mass', 'damping', 'friction']))
+    all_data.extend(get_summary_data(configs_dir / "humanoid_param.csv", "Humanoid-Param", param_sampling_str, param_range_str, ['mass', 'damping', 'friction']))
 
     # --- 5. Walker ---
     all_data.extend(get_summary_data(configs_dir / "walker_vel.csv", "Walker-Vel", vel_sampling_str, vel_range_str, ['velocity']))
-    all_data.extend(get_summary_data(configs_dir / "walker_param.csv", "Walker-Param", param_2_sampling_str, param_2_range_str, ['mass', 'damping', 'friction']))
+    all_data.extend(get_summary_data(configs_dir / "walker_param.csv", "Walker-Param", param_sampling_str, param_range_str, ['mass', 'damping', 'friction']))
     
     summary_output_path = configs_dir / "benchmark_summary.md"
     save_summary_table(all_data, output_path=summary_output_path)

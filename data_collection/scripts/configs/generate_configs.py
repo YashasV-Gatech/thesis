@@ -14,22 +14,23 @@ def generate_ant_dir_config(output_path: Path):
     print(f"-> Ant-Dir config saved")
 
 def generate_ant_param_config(output_path: Path):
-    """Generates config for Ant-Param: mass, damping, friction scaled from Log-Uniform(1.5^-3, 1.5^3)."""
+    """Generates config for Ant-Param: mass, damping, friction scaled from Log-Uniform(1.25^-2.5, 1.25^2.5)."""
     print(f"Generating Ant-Param config...")
     task_data = {'task_id': range(50)}
     param_names = ['mass', 'damping', 'friction']
     for param_name in param_names:
-        exponents = np.random.uniform(-3.0, 3.0, size=50)
-        task_data[f"{param_name}"] = 1.5**exponents
+        exponents = np.random.uniform(-2.5, 2.5, size=50)
+        task_data[f"{param_name}"] = 1.25**exponents
         
     tasks_df = pd.DataFrame(task_data)
     tasks_df.to_csv(output_path, index=False)
     print(f"-> Ant-Param config saved")
 
 def generate_cheetah_vel_config(output_path: Path):
-    """Generates config for Cheetah-Vel: target velocity from U[1.0, 3.0]."""
+    """Generates config for Cheetah-Vel: target velocity from Log-Uniform(2.0^-1.0, 2.0^1.0)."""
     print(f"Generating Cheetah-Vel config...")
-    target_velocities = np.random.uniform(1.0, 3.0, size=50)
+    exponents = np.random.uniform(-1.0, 1.0, size=50)
+    target_velocities = 2.0**exponents
     tasks_df = pd.DataFrame({
         'task_id': range(50),
         'velocity': target_velocities
@@ -38,22 +39,23 @@ def generate_cheetah_vel_config(output_path: Path):
     print(f"-> Cheetah-Vel config saved")
 
 def generate_cheetah_param_config(output_path: Path):
-    """Generates config for Cheetah-Param: mass and damping scaled from Log-Uniform(1.5^-3, 1.5^3)."""
+    """Generates config for Cheetah-Param: mass and damping scaled from Log-Uniform(1.25^-2.5, 1.25^2.5)."""
     print(f"Generating Cheetah-Param config...")
     task_data = {'task_id': range(50)}
     param_names = ['mass', 'damping']
     for param_name in param_names:
-        exponents = np.random.uniform(-3.0, 3.0, size=50)
-        task_data[f"{param_name}"] = 1.5**exponents
+        exponents = np.random.uniform(-2.5, 2.5, size=50)
+        task_data[f"{param_name}"] = 1.25**exponents
         
     tasks_df = pd.DataFrame(task_data)
     tasks_df.to_csv(output_path, index=False)
     print(f"-> Cheetah-Param config saved")
 
 def generate_hopper_vel_config(output_path: Path):
-    """Generates config for Hopper-Vel: target velocity from U[1.0, 3.0]."""
+    """Generates config for Hopper-Vel: target velocity from Log-Uniform(2.0^-1.0, 2.0^1.0)."""
     print(f"Generating Hopper-Vel config...")
-    target_velocities = np.random.uniform(1.0, 3.0, size=50)
+    exponents = np.random.uniform(-1.0, 1.0, size=50)
+    target_velocities = 2.0**exponents
     tasks_df = pd.DataFrame({
         'task_id': range(50),
         'velocity': target_velocities
@@ -62,13 +64,13 @@ def generate_hopper_vel_config(output_path: Path):
     print(f"-> Hopper-Vel config saved")
 
 def generate_hopper_param_config(output_path: Path):
-    """Generates config for Hopper-Param: mass, damping, friction scaled from Log-Uniform(1.5^-3, 1.5^3)."""
+    """Generates config for Hopper-Param: mass, damping, friction scaled from Log-Uniform(1.25^-2.5, 1.25^2.5)."""
     print(f"Generating Hopper-Param config...")
     task_data = {'task_id': range(50)}
     param_names = ['mass', 'damping', 'friction']
     for param_name in param_names:
-        exponents = np.random.uniform(-3.0, 3.0, size=50)
-        task_data[f"{param_name}"] = 1.5**exponents
+        exponents = np.random.uniform(-2.5, 2.5, size=50)
+        task_data[f"{param_name}"] = 1.25**exponents
         
     tasks_df = pd.DataFrame(task_data)
     tasks_df.to_csv(output_path, index=False)
@@ -86,22 +88,23 @@ def generate_humanoid_dir_config(output_path: Path):
     print(f"-> Humanoid-Dir config saved")
 
 def generate_humanoid_param_config(output_path: Path):
-    """Generates config for Humanoid-Param: mass, damping, friction scaled from Log-Uniform(1.5^-3, 1.5^3)."""
+    """Generates config for Humanoid-Param: mass, damping, friction scaled from Log-Uniform(1.25^-2.5, 1.25^2.5)."""
     print(f"Generating Humanoid-Param config...")
     task_data = {'task_id': range(50)}
     param_names = ['mass', 'damping', 'friction']
     for param_name in param_names:
-        exponents = np.random.uniform(-2.0, 2.0, size=50)
-        task_data[f"{param_name}"] = 1.5**exponents
+        exponents = np.random.uniform(-2.5, 2.5, size=50)
+        task_data[f"{param_name}"] = 1.25**exponents
         
     tasks_df = pd.DataFrame(task_data)
     tasks_df.to_csv(output_path, index=False)
     print(f"-> Humanoid-Param config saved")
 
 def generate_walker_vel_config(output_path: Path):
-    """Generates config for Walker-Vel: target velocity from U[1.0, 3.0]."""
+    """Generates config for Walker-Vel: target velocity from Log-Uniform(2.0^-1.0, 2.0^1.0)."""
     print(f"Generating Walker-Vel config...")
-    target_velocities = np.random.uniform(1.0, 3.0, size=50)
+    exponents = np.random.uniform(-1.0, 1.0, size=50)
+    target_velocities = 2.0**exponents
     tasks_df = pd.DataFrame({
         'task_id': range(50),
         'velocity': target_velocities
@@ -110,13 +113,13 @@ def generate_walker_vel_config(output_path: Path):
     print(f"-> Walker-Vel config saved")
 
 def generate_walker_param_config(output_path: Path):
-    """Generates config for Walker-Param: mass, damping, friction scaled from Log-Uniform(1.5^-3, 1.5^3)."""
+    """Generates config for Walker-Param: mass, damping, friction scaled from Log-Uniform(1.25^-2.5, 1.25^2.5)."""
     print(f"Generating Walker-Param config...")
     task_data = {'task_id': range(50)}
     param_names = ['mass', 'damping', 'friction']
     for param_name in param_names:
-        exponents = np.random.uniform(-2.0, 2.0, size=50)
-        task_data[f"{param_name}"] = 1.5**exponents
+        exponents = np.random.uniform(-2.5, 2.5, size=50)
+        task_data[f"{param_name}"] = 1.25**exponents
         
     tasks_df = pd.DataFrame(task_data)
     tasks_df.to_csv(output_path, index=False)
