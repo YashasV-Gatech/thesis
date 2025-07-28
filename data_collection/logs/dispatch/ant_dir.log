@@ -1,0 +1,105 @@
+nohup: ignoring input
+--- Dispatcher Configuration ---
+Benchmark:       ant_dir
+Tasks to run:    50 (from 0 to 49)
+Detected GPUs:   0 1 2 3 4 5 6 7 (8 GPUs)
+Max jobs/GPU:    3
+------------------------------
+Dispatching Task 0 to GPU 0. (49 tasks remaining)
+Dispatching Task 1 to GPU 1. (48 tasks remaining)
+Dispatching Task 2 to GPU 2. (47 tasks remaining)
+Dispatching Task 3 to GPU 3. (46 tasks remaining)
+Dispatching Task 4 to GPU 4. (45 tasks remaining)
+Dispatching Task 5 to GPU 5. (44 tasks remaining)
+Dispatching Task 6 to GPU 6. (43 tasks remaining)
+Dispatching Task 7 to GPU 7. (42 tasks remaining)
+Dispatching Task 8 to GPU 0. (41 tasks remaining)
+Dispatching Task 9 to GPU 1. (40 tasks remaining)
+Dispatching Task 10 to GPU 2. (39 tasks remaining)
+Dispatching Task 11 to GPU 3. (38 tasks remaining)
+Dispatching Task 12 to GPU 4. (37 tasks remaining)
+Dispatching Task 13 to GPU 5. (36 tasks remaining)
+Dispatching Task 14 to GPU 6. (35 tasks remaining)
+Dispatching Task 15 to GPU 7. (34 tasks remaining)
+Dispatching Task 16 to GPU 0. (33 tasks remaining)
+Dispatching Task 17 to GPU 1. (32 tasks remaining)
+Dispatching Task 18 to GPU 2. (31 tasks remaining)
+Dispatching Task 19 to GPU 3. (30 tasks remaining)
+Dispatching Task 20 to GPU 4. (29 tasks remaining)
+Dispatching Task 21 to GPU 5. (28 tasks remaining)
+Dispatching Task 22 to GPU 6. (27 tasks remaining)
+Dispatching Task 23 to GPU 7. (26 tasks remaining)
+Job with PID 1488035 on GPU 0 finished. Slot freed.
+Dispatching Task 24 to GPU 0. (25 tasks remaining)
+Job with PID 1487469 on GPU 0 finished. Slot freed.
+Dispatching Task 25 to GPU 0. (24 tasks remaining)
+Job with PID 1488613 on GPU 2 finished. Slot freed.
+Job with PID 1488049 on GPU 7 finished. Slot freed.
+Job with PID 1487484 on GPU 6 finished. Slot freed.
+Dispatching Task 26 to GPU 2. (23 tasks remaining)
+Dispatching Task 27 to GPU 6. (22 tasks remaining)
+Dispatching Task 28 to GPU 7. (21 tasks remaining)
+Job with PID 1488039 on GPU 2 finished. Slot freed.
+Job with PID 1487475 on GPU 2 finished. Slot freed.
+Dispatching Task 29 to GPU 2. (20 tasks remaining)
+Dispatching Task 30 to GPU 2. (19 tasks remaining)
+Job with PID 1488609 on GPU 0 finished. Slot freed.
+Dispatching Task 31 to GPU 0. (18 tasks remaining)
+Job with PID 1488037 on GPU 1 finished. Slot freed.
+Dispatching Task 32 to GPU 1. (17 tasks remaining)
+Job with PID 1487481 on GPU 5 finished. Slot freed.
+Dispatching Task 33 to GPU 5. (16 tasks remaining)
+Job with PID 1488619 on GPU 5 finished. Slot freed.
+Dispatching Task 34 to GPU 5. (15 tasks remaining)
+Job with PID 1488611 on GPU 1 finished. Slot freed.
+Dispatching Task 35 to GPU 1. (14 tasks remaining)
+Job with PID 1488621 on GPU 6 finished. Slot freed.
+Dispatching Task 36 to GPU 6. (13 tasks remaining)
+Job with PID 1488615 on GPU 3 finished. Slot freed.
+Job with PID 1487486 on GPU 7 finished. Slot freed.
+Dispatching Task 37 to GPU 3. (12 tasks remaining)
+Dispatching Task 38 to GPU 7. (11 tasks remaining)
+Job with PID 1488617 on GPU 4 finished. Slot freed.
+Dispatching Task 39 to GPU 4. (10 tasks remaining)
+Job with PID 1487477 on GPU 3 finished. Slot freed.
+Job with PID 1487479 on GPU 4 finished. Slot freed.
+Job with PID 1488043 on GPU 4 finished. Slot freed.
+Dispatching Task 40 to GPU 3. (9 tasks remaining)
+Dispatching Task 41 to GPU 4. (8 tasks remaining)
+Job with PID 1488041 on GPU 3 finished. Slot freed.
+Dispatching Task 42 to GPU 3. (7 tasks remaining)
+Dispatching Task 43 to GPU 4. (6 tasks remaining)
+Job with PID 1488047 on GPU 6 finished. Slot freed.
+Dispatching Task 44 to GPU 6. (5 tasks remaining)
+Job with PID 1488623 on GPU 7 finished. Slot freed.
+Dispatching Task 45 to GPU 7. (4 tasks remaining)
+Job with PID 1488045 on GPU 5 finished. Slot freed.
+Dispatching Task 46 to GPU 5. (3 tasks remaining)
+Job with PID 1487471 on GPU 1 finished. Slot freed.
+Dispatching Task 47 to GPU 1. (2 tasks remaining)
+Job with PID 1519363 on GPU 0 finished. Slot freed.
+Job with PID 1519266 on GPU 0 finished. Slot freed.
+Dispatching Task 48 to GPU 0. (1 tasks remaining)
+Dispatching Task 49 to GPU 0. (0 tasks remaining)
+Job with PID 1519457 on GPU 2 finished. Slot freed.
+Job with PID 1519878 on GPU 0 finished. Slot freed.
+Job with PID 1519459 on GPU 6 finished. Slot freed.
+Job with PID 1519461 on GPU 7 finished. Slot freed.
+Job with PID 1519968 on GPU 1 finished. Slot freed.
+Job with PID 1520181 on GPU 5 finished. Slot freed.
+Job with PID 1520299 on GPU 5 finished. Slot freed.
+Job with PID 1519782 on GPU 2 finished. Slot freed.
+Job with PID 1520599 on GPU 1 finished. Slot freed.
+Job with PID 1519686 on GPU 2 finished. Slot freed.
+Job with PID 1520764 on GPU 6 finished. Slot freed.
+Job with PID 1521480 on GPU 6 finished. Slot freed.
+Job with PID 1520856 on GPU 7 finished. Slot freed.
+Job with PID 1521039 on GPU 4 finished. Slot freed.
+Job with PID 1520854 on GPU 3 finished. Slot freed.
+Job with PID 1521294 on GPU 4 finished. Slot freed.
+Job with PID 1521133 on GPU 4 finished. Slot freed.
+Job with PID 1521836 on GPU 5 finished. Slot freed.
+Job with PID 1521131 on GPU 3 finished. Slot freed.
+Job with PID 1521292 on GPU 3 finished. Slot freed.
+Job with PID 1521637 on GPU 7 finished. Slot freed.
+Job with PID 1522027 on GPU 1 finished. Slot freed.
