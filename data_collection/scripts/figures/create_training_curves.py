@@ -114,7 +114,7 @@ def generate_individual_plots(benchmark: str, project_root: Path):
         "humanoid_dir": "Humanoid-Dir", "humanoid_param": "Humanoid-Param",
         "walker_vel": "Walker-Vel", "walker_param": "Walker-Param"
     }
-    output_dir = project_root / "data_collection/results/figures"
+    output_dir = project_root / "data_collection/results/figures/pdf_format"
     output_dir.mkdir(parents=True, exist_ok=True)
 
     # Plot Train Tasks - now saves as .pdf
