@@ -103,3 +103,6 @@ Job with PID 1521131 on GPU 3 finished. Slot freed.
 Job with PID 1521292 on GPU 3 finished. Slot freed.
 Job with PID 1521637 on GPU 7 finished. Slot freed.
 Job with PID 1522027 on GPU 1 finished. Slot freed.
+Job with PID 1552881 on GPU 0 finished. Slot freed.
+Job with PID 1553123 on GPU 0 finished. Slot freed.
+All jobs finished. Dispatcher shutting down.

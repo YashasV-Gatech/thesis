@@ -38,7 +38,6 @@ def _plot_single_figure(
 ):
     """Helper function to create and save one plot for a given set of tasks."""
     
-    # Create a new, single figure for this plot
     plt.figure(figsize=(8, 6))
     ax = plt.gca() # Get current axis
 
@@ -56,7 +55,8 @@ def _plot_single_figure(
     ax.set_ylim(y_lims)
 
     plt.tight_layout()
-    plt.savefig(output_path, dpi=300, bbox_inches='tight')
+    # Save as PDF. The 'dpi' argument is ignored for vector formats, but bbox_inches is crucial.
+    plt.savefig(output_path, bbox_inches='tight')
     plt.close() # Close the figure to free up memory
     print(f"Plot saved to {output_path}")
 
@@ -77,21 +77,16 @@ def generate_individual_plots(benchmark: str, project_root: Path):
         task_log_dir = logs_dir / f"{benchmark}_{task_id}"
         event_files = list(task_log_dir.rglob("events.out.tfevents.*"))
         
-        if not event_files:
-            continue
-
+        if not event_files: continue
         df = parse_tensorboard(event_files[0])
-        if df.empty:
-            continue
+        if df.empty: continue
         
         all_task_dfs[task_id] = df
 
         if not df['return'].isna().all():
-            current_max = df['return'].max()
-            current_min = df['return'].min()
+            current_max, current_min = df['return'].max(), df['return'].min()
             if np.isfinite(current_max) and np.isfinite(current_min):
-                max_return = max(max_return, current_max)
-                min_return = min(min_return, current_min)
+                max_return, min_return = max(max_return, current_max), min(min_return, current_min)
     
     if not all_task_dfs:
         print(f"No data found for benchmark {benchmark}. Exiting.")
@@ -113,28 +108,23 @@ def generate_individual_plots(benchmark: str, project_root: Path):
     test_dfs = {k: v for k, v in all_task_dfs.items() if k > TRAIN_TASK_END_ID}
 
     benchmark_name_map = {
-        "ant_dir": "Ant-Dir", 
-        "ant_param": "Ant-Param",
-        "cheetah_vel": "Cheetah-Vel", 
-        "cheetah_param": "Cheetah-Param",
-        "hopper_vel": "Hopper-Vel", 
-        "hopper_param": "Hopper-Param",
-        "humanoid_dir": "Humanoid-Dir", 
-        "humanoid_param": "Humanoid-Param",
-        "walker_vel": "Walker-Vel", 
-        "walker_param": "Walker-Param"
+        "ant_dir": "Ant-Dir", "ant_param": "Ant-Param",
+        "cheetah_vel": "Cheetah-Vel", "cheetah_param": "Cheetah-Param",
+        "hopper_vel": "Hopper-Vel", "hopper_param": "Hopper-Param",
+        "humanoid_dir": "Humanoid-Dir", "humanoid_param": "Humanoid-Param",
+        "walker_vel": "Walker-Vel", "walker_param": "Walker-Param"
     }
     output_dir = project_root / "data_collection/results/figures"
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    # Plot Train Tasks
+    # Plot Train Tasks - now saves as .pdf
     train_title = f'{benchmark_name_map[benchmark]} (Train Tasks)'
-    train_output_path = output_dir / f"{benchmark}_train_curves.png"
+    train_output_path = output_dir / f"{benchmark}_train_curves.pdf"
     _plot_single_figure(train_dfs, train_title, train_output_path, colors, y_lims)
 
-    # Plot Test Tasks
+    # Plot Test Tasks - now saves as .pdf
     test_title = f'{benchmark_name_map[benchmark]} (Test Tasks)'
-    test_output_path = output_dir / f"{benchmark}_test_curves.png"
+    test_output_path = output_dir / f"{benchmark}_test_curves.pdf"
     _plot_single_figure(test_dfs, test_title, test_output_path, colors, y_lims)
 
 

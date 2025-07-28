@@ -91,3 +91,18 @@ Job with PID 2649702 on GPU 4 finished. Slot freed.
 Job with PID 2651191 on GPU 0 finished. Slot freed.
 Job with PID 2650718 on GPU 1 finished. Slot freed.
 Job with PID 2650312 on GPU 0 finished. Slot freed.
+Job with PID 2795406 on GPU 0 finished. Slot freed.
+Job with PID 2793690 on GPU 4 finished. Slot freed.
+Job with PID 2794785 on GPU 1 finished. Slot freed.
+Job with PID 2795617 on GPU 4 finished. Slot freed.
+Job with PID 2795129 on GPU 1 finished. Slot freed.
+Job with PID 2792253 on GPU 3 finished. Slot freed.
+Job with PID 2794442 on GPU 2 finished. Slot freed.
+Job with PID 2794095 on GPU 5 finished. Slot freed.
+Job with PID 2793895 on GPU 2 finished. Slot freed.
+Job with PID 2795131 on GPU 3 finished. Slot freed.
+Job with PID 2794787 on GPU 3 finished. Slot freed.
+Job with PID 2795903 on GPU 5 finished. Slot freed.
+Job with PID 2794789 on GPU 5 finished. Slot freed.
+Job with PID 2796135 on GPU 2 finished. Slot freed.
+All jobs finished. Dispatcher shutting down.
