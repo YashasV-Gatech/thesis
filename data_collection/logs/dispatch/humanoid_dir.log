@@ -2,7 +2,7 @@ nohup: ignoring input
 --- Dispatcher Configuration ---
 Benchmark:       humanoid_dir
 Tasks to run:    50 (from 0 to 49)
-Detected GPUs:   0 1 2 3 4 5 (6 GPUs)
+Detected GPUs:   0 1 2 3 4 5 6 7 (8 GPUs)
 Max jobs/GPU:    3
 ------------------------------
 Dispatching Task 0 to GPU 0. (49 tasks remaining)
@@ -11,98 +11,98 @@ Dispatching Task 2 to GPU 2. (47 tasks remaining)
 Dispatching Task 3 to GPU 3. (46 tasks remaining)
 Dispatching Task 4 to GPU 4. (45 tasks remaining)
 Dispatching Task 5 to GPU 5. (44 tasks remaining)
-Dispatching Task 6 to GPU 0. (43 tasks remaining)
-Dispatching Task 7 to GPU 1. (42 tasks remaining)
-Dispatching Task 8 to GPU 2. (41 tasks remaining)
-Dispatching Task 9 to GPU 3. (40 tasks remaining)
-Dispatching Task 10 to GPU 4. (39 tasks remaining)
-Dispatching Task 11 to GPU 5. (38 tasks remaining)
-Dispatching Task 12 to GPU 0. (37 tasks remaining)
-Dispatching Task 13 to GPU 1. (36 tasks remaining)
-Dispatching Task 14 to GPU 2. (35 tasks remaining)
-Dispatching Task 15 to GPU 3. (34 tasks remaining)
-Dispatching Task 16 to GPU 4. (33 tasks remaining)
-Dispatching Task 17 to GPU 5. (32 tasks remaining)
-Job with PID 2550196 on GPU 5 finished. Slot freed.
-Job with PID 2550233 on GPU 3 finished. Slot freed.
-Dispatching Task 18 to GPU 3. (31 tasks remaining)
-Dispatching Task 19 to GPU 5. (30 tasks remaining)
-Job with PID 2550190 on GPU 2 finished. Slot freed.
-Dispatching Task 20 to GPU 2. (29 tasks remaining)
-Job with PID 2550186 on GPU 0 finished. Slot freed.
-Job with PID 2550150 on GPU 1 finished. Slot freed.
-Dispatching Task 21 to GPU 0. (28 tasks remaining)
-Dispatching Task 22 to GPU 1. (27 tasks remaining)
-Job with PID 2550152 on GPU 2 finished. Slot freed.
-Job with PID 2550156 on GPU 4 finished. Slot freed.
-Dispatching Task 23 to GPU 2. (26 tasks remaining)
-Dispatching Task 24 to GPU 4. (25 tasks remaining)
-Job with PID 2550194 on GPU 4 finished. Slot freed.
-Job with PID 2550229 on GPU 1 finished. Slot freed.
-Job with PID 2550158 on GPU 5 finished. Slot freed.
-Dispatching Task 25 to GPU 1. (24 tasks remaining)
+Dispatching Task 6 to GPU 6. (43 tasks remaining)
+Dispatching Task 7 to GPU 7. (42 tasks remaining)
+Dispatching Task 8 to GPU 0. (41 tasks remaining)
+Dispatching Task 9 to GPU 1. (40 tasks remaining)
+Dispatching Task 10 to GPU 2. (39 tasks remaining)
+Dispatching Task 11 to GPU 3. (38 tasks remaining)
+Dispatching Task 12 to GPU 4. (37 tasks remaining)
+Dispatching Task 13 to GPU 5. (36 tasks remaining)
+Dispatching Task 14 to GPU 6. (35 tasks remaining)
+Dispatching Task 15 to GPU 7. (34 tasks remaining)
+Dispatching Task 16 to GPU 0. (33 tasks remaining)
+Dispatching Task 17 to GPU 1. (32 tasks remaining)
+Dispatching Task 18 to GPU 2. (31 tasks remaining)
+Dispatching Task 19 to GPU 3. (30 tasks remaining)
+Dispatching Task 20 to GPU 4. (29 tasks remaining)
+Dispatching Task 21 to GPU 5. (28 tasks remaining)
+Dispatching Task 22 to GPU 6. (27 tasks remaining)
+Dispatching Task 23 to GPU 7. (26 tasks remaining)
+Job with PID 1639173 on GPU 3 finished. Slot freed.
+Dispatching Task 24 to GPU 3. (25 tasks remaining)
+Job with PID 1638607 on GPU 6 finished. Slot freed.
+Dispatching Task 25 to GPU 6. (24 tasks remaining)
+Job with PID 1639754 on GPU 4 finished. Slot freed.
 Dispatching Task 26 to GPU 4. (23 tasks remaining)
-Dispatching Task 27 to GPU 5. (22 tasks remaining)
-Job with PID 2550192 on GPU 3 finished. Slot freed.
-Dispatching Task 28 to GPU 3. (21 tasks remaining)
-Job with PID 2550235 on GPU 4 finished. Slot freed.
-Job with PID 2550237 on GPU 5 finished. Slot freed.
-Dispatching Task 29 to GPU 4. (20 tasks remaining)
-Dispatching Task 30 to GPU 5. (19 tasks remaining)
-Job with PID 2550154 on GPU 3 finished. Slot freed.
-Dispatching Task 31 to GPU 3. (18 tasks remaining)
-Job with PID 2550148 on GPU 0 finished. Slot freed.
-Job with PID 2550231 on GPU 2 finished. Slot freed.
-Dispatching Task 32 to GPU 0. (17 tasks remaining)
-Dispatching Task 33 to GPU 2. (16 tasks remaining)
-Job with PID 2550188 on GPU 1 finished. Slot freed.
-Dispatching Task 34 to GPU 1. (15 tasks remaining)
-Job with PID 2550227 on GPU 0 finished. Slot freed.
-Dispatching Task 35 to GPU 0. (14 tasks remaining)
-Job with PID 2647826 on GPU 3 finished. Slot freed.
-Dispatching Task 36 to GPU 3. (13 tasks remaining)
-Job with PID 2648734 on GPU 4 finished. Slot freed.
+Job with PID 1638601 on GPU 3 finished. Slot freed.
+Dispatching Task 27 to GPU 3. (22 tasks remaining)
+Job with PID 1638609 on GPU 7 finished. Slot freed.
+Dispatching Task 28 to GPU 7. (21 tasks remaining)
+Job with PID 1639758 on GPU 6 finished. Slot freed.
+Dispatching Task 29 to GPU 6. (20 tasks remaining)
+Job with PID 1639748 on GPU 1 finished. Slot freed.
+Dispatching Task 30 to GPU 1. (19 tasks remaining)
+Job with PID 1638596 on GPU 1 finished. Slot freed.
+Job with PID 1639169 on GPU 1 finished. Slot freed.
+Job with PID 1639167 on GPU 0 finished. Slot freed.
+Dispatching Task 31 to GPU 0. (18 tasks remaining)
+Dispatching Task 32 to GPU 1. (17 tasks remaining)
+Job with PID 1639756 on GPU 5 finished. Slot freed.
+Dispatching Task 33 to GPU 1. (16 tasks remaining)
+Dispatching Task 34 to GPU 5. (15 tasks remaining)
+Job with PID 1639760 on GPU 7 finished. Slot freed.
+Dispatching Task 35 to GPU 7. (14 tasks remaining)
+Job with PID 1639177 on GPU 5 finished. Slot freed.
+Dispatching Task 36 to GPU 5. (13 tasks remaining)
+Job with PID 1638603 on GPU 4 finished. Slot freed.
 Dispatching Task 37 to GPU 4. (12 tasks remaining)
-Job with PID 2648240 on GPU 2 finished. Slot freed.
-Dispatching Task 38 to GPU 2. (11 tasks remaining)
-Job with PID 2649010 on GPU 5 finished. Slot freed.
-Dispatching Task 39 to GPU 5. (10 tasks remaining)
-Job with PID 2648732 on GPU 2 finished. Slot freed.
-Dispatching Task 40 to GPU 2. (9 tasks remaining)
-Job with PID 2649971 on GPU 3 finished. Slot freed.
-Job with PID 2649006 on GPU 1 finished. Slot freed.
-Job with PID 2648464 on GPU 1 finished. Slot freed.
-Job with PID 2649704 on GPU 5 finished. Slot freed.
-Dispatching Task 41 to GPU 1. (8 tasks remaining)
-Dispatching Task 42 to GPU 3. (7 tasks remaining)
-Dispatching Task 43 to GPU 5. (6 tasks remaining)
-Job with PID 2649352 on GPU 3 finished. Slot freed.
-Dispatching Task 44 to GPU 1. (5 tasks remaining)
+Job with PID 1639175 on GPU 4 finished. Slot freed.
+Job with PID 1639181 on GPU 7 finished. Slot freed.
+Dispatching Task 38 to GPU 4. (11 tasks remaining)
+Dispatching Task 39 to GPU 7. (10 tasks remaining)
+Job with PID 1638592 on GPU 0 finished. Slot freed.
+Job with PID 1638605 on GPU 5 finished. Slot freed.
+Job with PID 1639746 on GPU 0 finished. Slot freed.
+Dispatching Task 40 to GPU 0. (9 tasks remaining)
+Dispatching Task 41 to GPU 5. (8 tasks remaining)
+Dispatching Task 42 to GPU 0. (7 tasks remaining)
+Job with PID 1639179 on GPU 6 finished. Slot freed.
+Dispatching Task 43 to GPU 6. (6 tasks remaining)
+Job with PID 1638599 on GPU 2 finished. Slot freed.
+Dispatching Task 44 to GPU 2. (5 tasks remaining)
+Job with PID 1639752 on GPU 3 finished. Slot freed.
 Dispatching Task 45 to GPU 3. (4 tasks remaining)
-Job with PID 2648462 on GPU 0 finished. Slot freed.
-Dispatching Task 46 to GPU 0. (3 tasks remaining)
-Job with PID 2649008 on GPU 4 finished. Slot freed.
-Dispatching Task 47 to GPU 4. (2 tasks remaining)
-Job with PID 2647828 on GPU 5 finished. Slot freed.
-Dispatching Task 48 to GPU 5. (1 tasks remaining)
-Job with PID 2650316 on GPU 2 finished. Slot freed.
-Dispatching Task 49 to GPU 2. (0 tasks remaining)
-Job with PID 2649702 on GPU 4 finished. Slot freed.
-Job with PID 2651191 on GPU 0 finished. Slot freed.
-Job with PID 2650718 on GPU 1 finished. Slot freed.
-Job with PID 2650312 on GPU 0 finished. Slot freed.
-Job with PID 2795406 on GPU 0 finished. Slot freed.
-Job with PID 2793690 on GPU 4 finished. Slot freed.
-Job with PID 2794785 on GPU 1 finished. Slot freed.
-Job with PID 2795617 on GPU 4 finished. Slot freed.
-Job with PID 2795129 on GPU 1 finished. Slot freed.
-Job with PID 2792253 on GPU 3 finished. Slot freed.
-Job with PID 2794442 on GPU 2 finished. Slot freed.
-Job with PID 2794095 on GPU 5 finished. Slot freed.
-Job with PID 2793895 on GPU 2 finished. Slot freed.
-Job with PID 2795131 on GPU 3 finished. Slot freed.
-Job with PID 2794787 on GPU 3 finished. Slot freed.
-Job with PID 2795903 on GPU 5 finished. Slot freed.
-Job with PID 2794789 on GPU 5 finished. Slot freed.
-Job with PID 2796135 on GPU 2 finished. Slot freed.
+Job with PID 1639171 on GPU 2 finished. Slot freed.
+Dispatching Task 46 to GPU 2. (3 tasks remaining)
+Job with PID 1639750 on GPU 2 finished. Slot freed.
+Dispatching Task 47 to GPU 2. (2 tasks remaining)
+Job with PID 1653117 on GPU 3 finished. Slot freed.
+Dispatching Task 48 to GPU 3. (1 tasks remaining)
+Job with PID 1653384 on GPU 3 finished. Slot freed.
+Dispatching Task 49 to GPU 3. (0 tasks remaining)
+Job with PID 1653462 on GPU 7 finished. Slot freed.
+Job with PID 1653192 on GPU 6 finished. Slot freed.
+Job with PID 1653691 on GPU 0 finished. Slot freed.
+Job with PID 1653612 on GPU 1 finished. Slot freed.
+Job with PID 1653988 on GPU 7 finished. Slot freed.
+Job with PID 1653536 on GPU 6 finished. Slot freed.
+Job with PID 1653693 on GPU 1 finished. Slot freed.
+Job with PID 1654412 on GPU 4 finished. Slot freed.
+Job with PID 1654865 on GPU 2 finished. Slot freed.
+Job with PID 1653303 on GPU 4 finished. Slot freed.
+Job with PID 1655049 on GPU 2 finished. Slot freed.
+Job with PID 1653833 on GPU 5 finished. Slot freed.
+Job with PID 1654414 on GPU 7 finished. Slot freed.
+Job with PID 1654556 on GPU 0 finished. Slot freed.
+Job with PID 1654702 on GPU 0 finished. Slot freed.
+Job with PID 1654298 on GPU 4 finished. Slot freed.
+Job with PID 1653831 on GPU 1 finished. Slot freed.
+Job with PID 1654778 on GPU 6 finished. Slot freed.
+Job with PID 1654214 on GPU 5 finished. Slot freed.
+Job with PID 1654978 on GPU 3 finished. Slot freed.
+Job with PID 1654558 on GPU 5 finished. Slot freed.
+Job with PID 1655124 on GPU 2 finished. Slot freed.
+Job with PID 1667928 on GPU 3 finished. Slot freed.
+Job with PID 1668009 on GPU 3 finished. Slot freed.
 All jobs finished. Dispatcher shutting down.
