@@ -1,0 +1,53 @@
+Started on July 28 at 7:53 PM
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh humanoid_dir 0 49 > data_collection/logs/dispatch/humanoid_dir.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh hopper_param 0 49 > data_collection/logs/dispatch/hopper_param.log 2>&1 &
+
+--------------------------------------------------------------------------------------------------------------------------------
+Started on July 28 at 1:00 AM
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh ant_dir 0 49 > data_collection/logs/dispatch/ant_dir.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh humanoid_dir 0 49 > data_collection/logs/dispatch/humanoid_dir.log 2>&1 &
+
+--------------------------------------------------------------------------------------------------------------------------------
+Done:
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh ant_dir 0 49 > data_collection/logs/dispatch/ant_dir.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh humanoid_dir 0 49 > data_collection/logs/dispatch/humanoid_dir.log 2>&1 &
+
+Started on July 26 at 6:10 AM
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh ant_param 0 49 > data_collection/logs/dispatch/ant_param.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh cheetah_vel 0 49 > data_collection/logs/dispatch/cheetah_vel.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh cheetah_param 0 49 > data_collection/logs/dispatch/cheetah_param.log 2>&1 &
+
+Started on July 26 at 5:30 PM
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh hopper_vel 0 49 > data_collection/logs/dispatch/hopper_vel.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh hopper_param 0 49 > data_collection/logs/dispatch/hopper_param.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh humanoid_param 0 49 > data_collection/logs/dispatch/humanoid_param.log 2>&1 &
+
+Started on July 27 at 2:15 AM
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh walker_vel 0 49 > data_collection/logs/dispatch/walker_vel.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh walker_param 0 49 > data_collection/logs/dispatch/walker_param.log 2>&1 &
+
+--------------------------------------------------------------------------------------------------------------------------------
+Started on July 24, 2025 at 11:50 AM
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh ant_dir 0 49 > data_collection/logs/dispatch/ant_dir.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh ant_param 0 49 > data_collection/logs/dispatch/ant_param.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh cheetah_vel 0 49 > data_collection/logs/dispatch/cheetah_vel.log 2>&1 &
+
+Started on July 24 at 5:50 PM (on bucks)
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh cheetah_param 0 49 > data_collection/logs/dispatch/cheetah_param.log 2>&1 &
+
+Started on July 24 at 10:55 PM (on raptors)
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh hopper_vel 0 49 > data_collection/logs/dispatch/hopper_vel.log 2>&1 &
+
+Started on July 24 at 10:56 PM (on heat)
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh hopper_param 0 49 > data_collection/logs/dispatch/hopper_param.log 2>&1 &
+
+Started on July 25 at 4:05 AM (on bucks)
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh humanoid_dir 0 49 > data_collection/logs/dispatch/humanoid_dir.log 2>&1 &
+
+Started on July 25 at 4:50 PM (on bucks; after MUJOCO_LOG error)
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh humanoid_param 0 49 > data_collection/logs/dispatch/humanoid_param.log 2>&1 &
+
+Started on July 25 at 10:15 PM (on raptors, heat; after MUJOCO_LOG error)
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh walker_vel 0 49 > data_collection/logs/dispatch/walker_vel.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_create_checkpoints.sh walker_param 0 49 > data_collection/logs/dispatch/walker_param.log 2>&1 &
+--------------------------------------------------------------------------------------------------------------------------------

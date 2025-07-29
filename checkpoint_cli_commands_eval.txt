@@ -1,0 +1,10 @@
+nohup ./data_collection/scripts/dispatch/run_evaluate_checkpoints.sh ant_dir > data_collection/logs/dispatch/checkpoint_eval/ant_dir.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_evaluate_checkpoints.sh ant_param > data_collection/logs/dispatch/checkpoint_eval/ant_param.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_evaluate_checkpoints.sh cheetah_vel > data_collection/logs/dispatch/checkpoint_eval/cheetah_vel.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_evaluate_checkpoints.sh cheetah_param > data_collection/logs/dispatch/checkpoint_eval/cheetah_param.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_evaluate_checkpoints.sh hopper_vel > data_collection/logs/dispatch/checkpoint_eval/hopper_vel.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_evaluate_checkpoints.sh hopper_param > data_collection/logs/dispatch/checkpoint_eval/hopper_param.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_evaluate_checkpoints.sh humanoid_dir > data_collection/logs/dispatch/checkpoint_eval/humanoid_dir.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_evaluate_checkpoints.sh humanoid_param > data_collection/logs/dispatch/checkpoint_eval/humanoid_param.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_evaluate_checkpoints.sh walker_vel > data_collection/logs/dispatch/checkpoint_eval/walker_vel.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_evaluate_checkpoints.sh walker_param > data_collection/logs/dispatch/checkpoint_eval/walker_param.log 2>&1 &

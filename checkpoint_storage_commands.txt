@@ -1,0 +1,47 @@
+Step 1: Navigate to the Source Directory
+```
+cd ~/thesis/data_collection/results/checkpoint_policies/
+```
+
+Step 2: Move the Large Directories
+```
+# The destination path you've already created
+DEST_PATH="/project/yvaidya3/thesis_storage/data_collection/results/checkpoint_policies/"
+
+# Move the directories
+mv -v ant_dir/ "$DEST_PATH"
+mv -v ant_param/ "$DEST_PATH"
+mv -v cheetah_vel/ "$DEST_PATH"
+mv -v cheetah_param/ "$DEST_PATH"
+mv -v hopper_vel/ "$DEST_PATH"
+mv -v hopper_param/ "$DEST_PATH"
+mv -v humanoid_dir/ "$DEST_PATH"
+mv -v humanoid_param/ "$DEST_PATH"
+mv -v walker_vel/ "$DEST_PATH"
+mv -v walker_param/ "$DEST_PATH"
+```
+
+Step 3: Create the Symbolic Links
+```
+# Make sure you are still in ~/thesis/data_collection/results/checkpoint_policies/
+
+# The destination path from before
+DEST_PATH="/project/yvaidya3/thesis_storage/data_collection/results/checkpoint_policies/"
+
+# Create the links
+ln -s "${DEST_PATH}ant_dir" .
+ln -s "${DEST_PATH}ant_param" .
+ln -s "${DEST_PATH}cheetah_vel" .
+ln -s "${DEST_PATH}cheetah_param" .
+ln -s "${DEST_PATH}hopper_vel" .
+ln -s "${DEST_PATH}hopper_param" .
+ln -s "${DEST_PATH}humanoid_dir" .
+ln -s "${DEST_PATH}humanoid_param" .
+ln -s "${DEST_PATH}walker_vel" .
+ln -s "${DEST_PATH}walker_param" .
+```
+
+Step 4: Verify Everything
+```
+df -h /nethome/yvaidya3
+```

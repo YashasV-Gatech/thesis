@@ -1,4 +1,4 @@
---- Running on GPU: 0 ---
+--- Running on GPU: 2 ---
 --- Starting Evaluation for Benchmark: hopper_param, Task: 49 ---
   Evaluating Task 49...
 Wrapping the env with a `Monitor` wrapper

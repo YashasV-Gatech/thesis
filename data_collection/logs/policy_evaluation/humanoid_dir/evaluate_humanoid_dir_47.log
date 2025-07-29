@@ -1,4 +1,4 @@
---- Running on GPU: 4 ---
+--- Running on GPU: 5 ---
 --- Starting Evaluation for Benchmark: humanoid_dir, Task: 47 ---
   Evaluating Task 47...
 Wrapping the env with a `Monitor` wrapper

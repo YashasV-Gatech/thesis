@@ -5,3 +5,4 @@ stable-baselines3>=2.0.0
 tensorboard
 matplotlib
 seaborn
+pillow
