@@ -17,12 +17,12 @@ BENCHMARK_NAME_MAP = {
     "walker_param": "Walker-Param"
 }
 
-QUALITY_ORDER = ['low', 'medium', 'high', 'expert']
+QUALITY_ORDER = ['expert', 'high', 'medium', 'low']
 QUALITY_NAME_MAP = {
-    'low': 'Low Quality',
-    'medium': 'Medium Quality',
-    'high': 'High Quality',
-    'expert': 'Expert Quality'
+    'expert': 'Expert',
+    'high': 'High',
+    'medium': 'Medium',
+    'low': 'Low'
 }
 
 def generate_markdown_table(df: pd.DataFrame, output_path: Path):
@@ -31,7 +31,6 @@ def generate_markdown_table(df: pd.DataFrame, output_path: Path):
     """
     print(f"\n--- Generating Markdown Table ---")
 
-    # This part remains the same
     stats_df = df.groupby(['benchmark', 'quality'])['timestep_k'].agg(['mean', 'std']).reset_index()
     stats_df['formatted_stats'] = stats_df.apply(
         lambda row: f"{row['mean']:.0f}K ± {row['std']:.0f}K", axis=1
@@ -47,12 +46,21 @@ def generate_markdown_table(df: pd.DataFrame, output_path: Path):
     
     pivoted_table.index.name = "Benchmark"
 
+    # Define the desired order and reindex the table rows.
+    benchmark_order = [
+        "Ant-Dir", "Ant-Param",
+        "Cheetah-Vel", "Cheetah-Param",
+        "Hopper-Vel", "Hopper-Param",
+        "Humanoid-Dir", "Humanoid-Param",
+        "Walker-Vel", "Walker-Param",
+    ]
+    pivoted_table = pivoted_table.reindex(benchmark_order)
+
     # Prepare content for the markdown file
     caption = "Table X: Mean Training Timesteps (± Std. Dev.) for Selected Policy Qualities. Timesteps are measured in thousands (K)."
     table_string = pivoted_table.to_markdown()
     markdown_content = f"{caption}\n\n{table_string}\n"
     
-    # Write the content to the specified output file
     output_path.write_text(markdown_content)
     print(f"✅ Markdown table saved successfully to: {output_path}")
     print("-" * 50)
@@ -63,6 +71,16 @@ def generate_point_plot(df: pd.DataFrame, output_path: Path):
     Generates and saves a point plot visualizing the timestep distributions.
     """
     print(f"\n--- Generating Point Plot ---")
+
+    # Define the desired order and apply it to the 'benchmark' column for plotting.
+    benchmark_order = [
+        "Ant-Dir", "Ant-Param",
+        "Cheetah-Vel", "Cheetah-Param",
+        "Hopper-Vel", "Hopper-Param",
+        "Humanoid-Dir", "Humanoid-Param",
+        "Walker-Vel", "Walker-Param",
+    ]
+    df['benchmark'] = pd.Categorical(df['benchmark'], categories=benchmark_order, ordered=True)
     
     plt.style.use('seaborn-v0_8-whitegrid')
     fig, ax = plt.subplots(figsize=(16, 9))
@@ -76,36 +94,33 @@ def generate_point_plot(df: pd.DataFrame, output_path: Path):
         palette='viridis',
         errorbar='sd',
         dodge=0.4,
-        linestyles='--',
+        linestyle='none',
         markers='o',
         ax=ax
     )
 
-    ax.set_title("Mean Training Timesteps for Selected Policy Qualities Across Benchmarks", fontsize=18, pad=20)
+    ax.set_title("Average Timesteps for Checkpoint Quality, by Benchmark", fontsize=18, pad=20)
     ax.set_xlabel("Benchmark", fontsize=14)
     ax.set_ylabel("Timesteps (in Thousands)", fontsize=14)
-    ax.tick_params(axis='y', labelsize=12) # For y-axis only
+    ax.tick_params(axis='y', labelsize=12) 
 
     ax.tick_params(axis='x', labelsize=12)
     plt.setp(ax.get_xticklabels(), rotation=40, ha="right", rotation_mode="anchor")
 
     handles, labels = ax.get_legend_handles_labels()
-    ax.legend(
-        handles=handles,
-        labels=[QUALITY_NAME_MAP[label] for label in labels],
-        title='Policy Quality',
+    ax.get_legend().remove() 
+
+    fig.legend(
+        handles,
+        [QUALITY_NAME_MAP[label] for label in labels],
+        title='Quality',
         fontsize=12,
-        title_fontsize=14
+        title_fontsize=14,
+        loc='center left',
+        bbox_to_anchor=(0.975, 0.75)
     )
     
-    plt.tight_layout()
-
-    # --- MODIFICATION FOR ICLR-SUITABLE PLOT ---
-    # We save to a vector format (.pdf) for infinite scalability and professionalism.
-    # 1. The output_path in main() is now a .pdf file.
-    # 2. We remove the 'dpi' argument, as it's for raster images (like .png).
-    # 3. We add 'bbox_inches="tight"' to ensure the saved plot is neatly cropped
-    #    without extra whitespace, which is crucial for including in papers.
+    plt.subplots_adjust(right=0.975)
     plt.savefig(output_path, bbox_inches='tight')
     
     print(f"✅ Plot saved successfully to: {output_path}")
@@ -121,8 +136,6 @@ def main():
     output_dir = project_root / "data_collection/results/aggregated"
     output_dir.mkdir(parents=True, exist_ok=True)
     
-    # --- MODIFICATION FOR ICLR-SUITABLE PLOT ---
-    # Change the output file extension from .png to .pdf to generate a vector graphic.
     plot_output_path = output_dir / "policy_quality_vs_timesteps.pdf"
     table_output_path = output_dir / "summary_table.md"
 
@@ -134,6 +147,7 @@ def main():
     df = pd.read_csv(input_csv_path)
     df['timestep_k'] = df['timestep'] / 1000
     
+    # Map to the pretty names used in the ordering list
     df['benchmark'] = df['benchmark'].map(BENCHMARK_NAME_MAP)
 
     generate_markdown_table(df, table_output_path)
