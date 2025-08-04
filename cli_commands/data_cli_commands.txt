@@ -1,0 +1,10 @@
+nohup ./data_collection/scripts/dispatch/run_collect_datasets.sh ant_dir > data_collection/logs/dispatch/data/collect_datasets_ant_dir.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_collect_datasets.sh ant_param > data_collection/logs/dispatch/data/collect_datasets_ant_param.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_collect_datasets.sh cheetah_vel > data_collection/logs/dispatch/data/collect_datasets_cheetah_vel.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_collect_datasets.sh cheetah_param > data_collection/logs/dispatch/data/collect_datasets_cheetah_param.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_collect_datasets.sh hopper_vel > data_collection/logs/dispatch/data/collect_datasets_hopper_vel.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_collect_datasets.sh hopper_param > data_collection/logs/dispatch/data/collect_datasets_hopper_param.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_collect_datasets.sh humanoid_dir > data_collection/logs/dispatch/data/collect_datasets_humanoid_dir.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_collect_datasets.sh humanoid_param > data_collection/logs/dispatch/data/collect_datasets_humanoid_param.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_collect_datasets.sh walker_vel > data_collection/logs/dispatch/data/collect_datasets_walker_vel.log 2>&1 &
+nohup ./data_collection/scripts/dispatch/run_collect_datasets.sh walker_param > data_collection/logs/dispatch/data/collect_datasets_walker_param.log 2>&1 &
